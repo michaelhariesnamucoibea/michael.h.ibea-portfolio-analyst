@@ -1,0 +1,30 @@
+<svg width="1000" height="420" viewBox="0 0 1000 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="420" rx="32" fill="#F7FBFF"/>
+  <defs>
+    <filter id="s" x="0" y="0" width="1000" height="420">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-opacity=".10"/>
+    </filter>
+  </defs>
+  <g filter="url(#s)">
+    <rect x="52" y="92" width="165" height="128" rx="24" fill="white" stroke="#D8E6F7"/>
+    <rect x="292" y="92" width="165" height="128" rx="24" fill="white" stroke="#D8E6F7"/>
+    <rect x="532" y="92" width="165" height="128" rx="24" fill="white" stroke="#D8E6F7"/>
+    <rect x="772" y="92" width="165" height="128" rx="24" fill="white" stroke="#D8E6F7"/>
+  </g>
+  <text x="95" y="145" font-family="Arial" font-size="24" fill="#0B1F42" font-weight="800">Sources</text>
+  <text x="80" y="180" font-family="Arial" font-size="15" fill="#5E6B7D">CRM · ERP · APIs</text>
+  <text x="318" y="145" font-family="Arial" font-size="24" fill="#0B1F42" font-weight="800">ETL / ELT</text>
+  <text x="320" y="180" font-family="Arial" font-size="15" fill="#5E6B7D">Airflow · dbt · Spark</text>
+  <text x="564" y="145" font-family="Arial" font-size="24" fill="#0B1F42" font-weight="800">Quality</text>
+  <text x="558" y="180" font-family="Arial" font-size="15" fill="#5E6B7D">Tests · lineage · rules</text>
+  <text x="808" y="145" font-family="Arial" font-size="24" fill="#0B1F42" font-weight="800">Insights</text>
+  <text x="800" y="180" font-family="Arial" font-size="15" fill="#5E6B7D">Power BI · Tableau</text>
+  <path d="M227 156 H282" stroke="#1463D8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M467 156 H522" stroke="#1463D8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M707 156 H762" stroke="#1463D8" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="254" cy="156" r="9" fill="#1463D8"/>
+  <circle cx="494" cy="156" r="9" fill="#1463D8"/>
+  <circle cx="734" cy="156" r="9" fill="#1463D8"/>
+  <rect x="120" y="278" width="760" height="44" rx="22" fill="#EAF3FF" stroke="#CFE4FF"/>
+  <text x="210" y="307" font-family="Arial" font-size="19" fill="#0B1F42" font-weight="700">Business requirements → trusted data models → executive decision support</text>
+</svg>
